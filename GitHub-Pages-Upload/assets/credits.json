@@ -1,0 +1,90 @@
+{
+  "logos": [
+    {
+      "file": "logos/zju.png",
+      "institution": "Zhejiang University",
+      "source_page": "https://www.zju.edu.cn/514/listm.htm",
+      "original_image_url": "https://www.zju.edu.cn/_upload/article/images/c3/98/1fb1d281492eb477a098ef7a2901/6d8d432f-56ac-47eb-b22d-a23b103aed01.png"
+    },
+    {
+      "file": "logos/astar.png",
+      "institution": "A*STAR",
+      "source_page": "https://www.a-star.edu.sg/",
+      "original_image_url": "https://www.a-star.edu.sg/api/media/53d6d556-a0aa-4bcb-9ba8-4eb1fc9ae750/ASTAR%20HQ%20Corporate%20Website.png"
+    },
+    {
+      "file": "logos/melbourne.svg",
+      "institution": "University of Melbourne",
+      "source_page": "https://designsystem.web.unimelb.edu.au/components/logo-listing/",
+      "original_image_url": "https://designsystem.web.unimelb.edu.au/static/img/logo-icon.svg"
+    },
+    {
+      "file": "logos/glodon.svg",
+      "institution": "Glodon",
+      "source_page": "https://www.glodon.com/index.html",
+      "original_image_url": "https://wwwcdn.glodon.com/home/images/logo2025.svg"
+    },
+    {
+      "file": "logos/china-mobile.svg",
+      "institution": "China Mobile",
+      "source_page": "https://www.chinamobileltd.com/en/global/home.php",
+      "original_image_url": "https://www.chinamobileltd.com/en/images/global/logo.svg"
+    },
+    {
+      "file": "logos/korea.png",
+      "institution": "Korea University",
+      "source_page": "https://www.korea.edu/en/1011/subview.do",
+      "original_image_url": "https://www.korea.edu/sites/en/images/common/logo_c.png"
+    },
+    {
+      "file": "logos/ntu.png",
+      "source_page": "https://www.ntu.edu.sg/",
+      "original_image_url": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/NTU_Logo.png"
+    },
+    {
+      "file": "logos/teleai-evol.jpg",
+      "source_page": "https://zhaoj9014.github.io/",
+      "original_image_url": "https://zhaoj9014.github.io/images/EVOL_new.jpg"
+    },
+    {
+      "file": "logos/binjiang.png",
+      "source_page": "http://ibj.zju.edu.cn/",
+      "original_image_url": "http://ibj.zju.edu.cn/uploads/allimg/20230925/1-230925110509350.png"
+    },
+    {
+      "file": "logos/gentel.svg",
+      "source_page": "https://gentel.com/zh/about-us",
+      "original_image_url": "https://gentel.com/images/logo.svg"
+    }
+  ],
+  "figure": {
+    "file": "kinguard-overview.png",
+    "source_page": "https://github.com/Xuzhenhua55/KinGuard",
+    "original_image_url": "https://raw.githubusercontent.com/Xuzhenhua55/KinGuard/main/Figure/overview.png"
+  },
+  "fonts": [
+    {
+      "family": "Lato",
+      "weight": "400",
+      "source_url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHvxk.ttf",
+      "file": "lato-regular.ttf"
+    },
+    {
+      "family": "Lato",
+      "weight": "700",
+      "source_url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVew8.ttf",
+      "file": "lato-bold.ttf"
+    },
+    {
+      "family": "LXGW WenKai TC",
+      "weight": 400,
+      "source_page": "https://fonts.google.com/specimen/LXGW+WenKai+TC",
+      "file": "wenkai-profile.ttf",
+      "subset_characters": 366
+    }
+  ],
+  "portrait": {
+    "file": "xiaoning-tian.jpg",
+    "source": "Supplied by site owner"
+  }
+}
